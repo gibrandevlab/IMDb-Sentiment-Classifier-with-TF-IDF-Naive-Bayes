@@ -92,6 +92,16 @@ def predict_sentiment(text):
     return "Positif" if pred == 1 else "Negatif"
 ```
 
+### 9. Penyimpanan Model
+Model yang telah dilatih dan vectorizer TF-IDF disimpan ke dalam file `.pkl` agar dapat digunakan kembali tanpa perlu melatih ulang.
+```python
+import pickle
+with open('model_sentiment_film.pkl', 'wb') as f:
+  pickle.dump(model, f)
+with open('vektorizer.pkl', 'wb') as f:
+  pickle.dump(vectorizer, f)
+```
+
 ## 📊 Hasil yang Dicapai
 
 - **Akurasi model**: ±85% pada data uji (15.000 ulasan)
@@ -112,6 +122,8 @@ Contoh prediksi:
 ## 📁 Struktur File
 
 - `Analisis_Sentimen_Ulasan_Film.ipynb` : Notebook Google Colab (kode lengkap)
+- `model_sentiment_film.pkl` : Model Naive Bayes yang sudah dilatih
+- `vektorizer.pkl` : TfidfVectorizer yang sudah di-fit
 - `README.md` : Dokumentasi ini
 - `requirements.txt` : (opsional) daftar pustaka
 
@@ -129,6 +141,6 @@ Proyek ini dibuat untuk tujuan pembelajaran. Bebas digunakan dan dimodifikasi.
 
 ## 👨💻 Kontak
 
-Dibuat oleh [Nama Kamu] – [email atau link GitHub]
+Dibuat oleh Afwan Gibran Muhammad Algiffari - Email: Afwangibran19@gmail.com/19231248@bsi.ac.id
 
 Jika ada pertanyaan, silakan buka issue atau hubungi langsung.
